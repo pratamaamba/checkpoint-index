@@ -1,0 +1,1 @@
+﻿{"name":"checkpoint-index","private":true,"type":"module","scripts":{"start":"node src/index.mjs"}}
